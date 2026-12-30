@@ -1,0 +1,8 @@
+:HL["/clinic-preview/_next/static/chunks/1lnq02plc5e5s.css","style"]
+:HC["/",""]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"id","t":"d","k":"shoulder","s":[]},"h":131168,"c":"$Q5"}]]
+3:[["children",{"s":"treatments","h":262240,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"clinic","t":"d","k":"korea-hospital","s":[]},"h":393312,"c":"$Q3"}]]
+1:[["children",{"s":"c","h":262240,"c":"$Q2"}]]
+0:{"b":"TNwkSNIlXKoH1_plGnJ0D","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
