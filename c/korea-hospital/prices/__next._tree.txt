@@ -1,7 +1,8 @@
+:HL["/clinic-preview/_next/static/chunks/0grs00w3zc018.css","style"]
 :HL["/clinic-preview/_next/static/chunks/1lnq02plc5e5s.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"prices","h":96,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"clinic","t":"d","k":"korea-hospital","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"c","h":262240,"c":"$Q2"}]]
-0:{"b":"TNwkSNIlXKoH1_plGnJ0D","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"ayi_hQ0GanxrPP_fJiuny","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

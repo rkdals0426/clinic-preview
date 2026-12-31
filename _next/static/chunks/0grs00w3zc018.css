@@ -1,0 +1,1 @@
+body:has(#nl-badge-frame) .kh .up{bottom:76px}@media (max-width:1180px){body:has(#nl-badge-frame) .kh .up{bottom:148px}body:has(#nl-badge-frame) .kh .dock{padding-bottom:62px}body:has(#nl-badge-frame) .kh .foot{padding-bottom:190px}}@media (max-width:760px){body:has(#nl-badge-frame) .kh .hero{height:calc(100svh - 80px)}}

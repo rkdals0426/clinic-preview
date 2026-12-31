@@ -1,3 +1,4 @@
+:HL["/clinic-preview/_next/static/chunks/0grs00w3zc018.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"TNwkSNIlXKoH1_plGnJ0D","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ayi_hQ0GanxrPP_fJiuny","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
